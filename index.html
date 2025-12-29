@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PDF</title>
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+    body { margin: 0; padding: 24px; max-width: 860px; }
+    .card { border: 1px solid rgba(127,127,127,.25); border-radius: 16px; padding: 18px; }
+    h1 { font-size: 20px; margin: 0 0 10px; }
+    p { margin: 8px 0; line-height: 1.45; }
+    a.btn {
+      display: inline-block; padding: 10px 14px; border-radius: 12px;
+      border: 1px solid rgba(127,127,127,.35); text-decoration: none;
+      margin-right: 10px;
+    }
+    code { padding: 2px 6px; border-radius: 8px; background: rgba(127,127,127,.12); }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>📄 Tài liệu PDF</h1>
+    <p>Trang siêu nhẹ: chỉ <code>index.html</code> + <code>exam.pdf</code>, không dùng PDF.js.</p>
+    <p>
+      <a class="btn" href="exam.pdf">Mở PDF</a>
+      <a class="btn" href="exam.pdf" download>Tải về</a>
+    </p>
+    <p style="opacity:.75">Nếu hosting hỗ trợ <code>HTTP Range</code>, PDF thường tải theo từng phần khi cuộn.</p>
+  </div>
+</body>
+</html>
